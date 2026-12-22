@@ -1,6 +1,6 @@
 # Atalay Durdu
 
-I'm a Senior Technical Business Analyst with 12+ years in capital markets: trade surveillance, risk and data migration. I also build AI and automation tools. At work that has included a tool that compares UAT and production data, and a multi-agent proof of concept that answers plain English questions from databases and documents.
+I'm a Senior Technical Business Analyst with 12+ years in capital markets: trade surveillance, risk and data migration. I also build AI and automation tools. I built a tool that compares UAT and production data, and a multi-agent proof of concept that answers plain English questions from databases and documents.
 
 [![My portfolio, atalaydurdu.com](https://www.atalaydurdu.com/opengraph.jpg)](https://www.atalaydurdu.com)
 
