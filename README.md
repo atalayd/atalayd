@@ -12,7 +12,7 @@ I saw a video on Instagram where a guy said you can give five AI agents names an
 
 ## [Glidepath](https://github.com/atalayd/glidepath-planner)
 
-With a 0% credit card you pay no interest until the offer ends. Glidepath keeps your cards and bills in one place and shows you where things are heading, so you see a problem months before it happens. You can ask it questions about your own numbers too. [Add a little extra each month](https://www.atalaydurdu.com/live/glidepath/forecast) and watch the payoff date move.
+With a 0% credit card you pay no interest until the offer ends. Glidepath keeps your cards and bills in one place and tells you months ahead if you won't be done by then. [Add a little extra each month](https://www.atalaydurdu.com/live/glidepath/forecast) in the demo and watch the payoff date move. Coming soon: plug in your own OpenRouter key and drop in a bank statement. The AI puts your accounts and transactions where they belong, so you don't have to type them in.
 
 [![Dragging the extra payment slider moves the card payoff date from September 2027 to April 2027](https://raw.githubusercontent.com/atalayd/glidepath-planner/main/docs/forecast.gif)](https://www.atalaydurdu.com/live/glidepath/forecast)
 
