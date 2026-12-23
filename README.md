@@ -20,7 +20,7 @@ A 0% credit card is great until you miss the end date. Glidepath warns you month
 
 ## [Trending Hub](https://trendinghub.app/)
 
-This one has nothing to do with my work. It's a 3D Earth that shows what 30 countries are watching, reading, playing and looking up. When a country turns to face you, a beam of light shoots up from it and a window opens with a video that's popular there. [Give it a spin](https://trendinghub.app/) and see what people in Nigeria or Japan are watching.
+This one has nothing to do with my work. It's a 3D Earth that shows what the world is watching, reading, playing and looking up. When a country turns to face you, a beam of light shoots up from it and a window opens with a video that's popular there. [Give it a spin](https://trendinghub.app/) and see what people in Nigeria or Japan are watching.
 
 [![The Earth turning, with beams of light rising from countries to small video windows](images/trending-hub.webp)](https://trendinghub.app/)
 
