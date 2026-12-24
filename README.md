@@ -10,11 +10,11 @@ I saw a video on Instagram where a guy said you can give five AI agents names an
 
 [![173 small tiles, one for each backtest, fly towards five checks and most of them stop early](images/guess.gif)](https://www.atalaydurdu.com/#projects/ai-trading-engine)
 
-## [Glidepath](https://github.com/atalayd/glidepath-planner)
+## [Bills, We Need to Talk](https://billsweneedtotalk.com/)
 
-With a 0% credit card you pay no interest until the offer ends. Glidepath keeps your cards and bills in one place and tells you months ahead if you won't be done by then. [Add a little extra each month](https://www.atalaydurdu.com/live/glidepath/forecast) in the demo and watch the payoff date move. Coming soon: plug in your own OpenRouter key and drop in a bank statement. The AI puts your accounts and transactions where they belong, so you don't have to type them in.
+Some credit cards charge no interest for the first year or so, and the trick is to pay them off before that ends. Add your bills and cards, and this app tells you which card to pay first. If you won't make it in time, it warns you months ahead. You can also plug in an OpenRouter key and drop in a bank statement, and the AI fills in what it finds so you don't have to type it. [Try the demo](https://billsweneedtotalk.com/demo), it doesn't need an account.
 
-[![Dragging the extra payment slider moves the card payoff date from September 2027 to April 2027](https://raw.githubusercontent.com/atalayd/glidepath-planner/main/docs/forecast.gif)](https://www.atalaydurdu.com/live/glidepath/forecast)
+[![Five credit cards stand on a dark floor and sink one by one, month by month, until each says paid off](images/bills.webp)](https://billsweneedtotalk.com/)
 
 ## [Trending Hub](https://trendinghub.app/)
 
