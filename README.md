@@ -12,7 +12,7 @@ I saw a video on Instagram where a guy said you can give five AI agents names an
 
 ## [Hand Your Bills](https://handyourbills.com/)
 
-Some credit cards charge no interest for the first year or so, and the trick is to pay them off before that ends. Add your bills and cards, and this app tells you which card to pay first. If you won't make it in time, it warns you months ahead. You can also plug in an OpenRouter key and drop in a bank statement, and the AI fills in what it finds so you don't have to type it. [Try the demo](https://handyourbills.com/demo), it doesn't need an account.
+Some credit cards charge no interest for the first year or so, and the trick is to pay them off before that ends. Hand this app your bills and cards, and it tells you which card to pay first. If you won't make it in time, it warns you months ahead. You can also plug in an OpenRouter key and drop in a bank statement, and the AI fills in what it finds so you don't have to type it. [Try the demo](https://handyourbills.com/demo), it doesn't need an account.
 
 [![Five credit cards stand on a dark floor and sink one by one, month by month, until each says paid off](images/bills.webp)](https://handyourbills.com/)
 
